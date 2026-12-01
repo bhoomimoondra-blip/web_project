@@ -1,0 +1,301 @@
+\'universal selector\
+*{
+background-color: bisque;
+font-family: 'courier new', 'courier','monospace';
+/text-align: center;/
+}
+\'Element selector\
+
+
+p{
+    color: green;
+
+}
+a{
+    color:brown;
+}
+\'class selector\
+
+.about-para{
+    color:rebeccapurple
+}
+
+\'id selector\
+#heading {
+     color: blueviolet;
+}
+\'element style\
+text-decoration :more 
+\'Group selector\
+h2, p, a {
+      font-size: 14px;
+  }
+p{
+    color:blue;
+
+}
+footer p{
+    font-size: 14px;
+    color:red
+}
+
+div p {
+    color:black
+
+}
+.box-model{
+    /*first parameter i.e. 20px is for top and bottom and 2nd parameter i.e. 80 px is for left and right
+    padding*/
+    padding: 20px 80px;
+    border: 1px solid black;
+    margin: 20px;
+    width: 300px;
+}
+span{
+    /INline never accepts height and width/
+    border:1px solid black;
+    height: 50px;
+    width:400px;
+    padding: 20px 80px;
+    margin: 20px;
+    display: block;
+}
+span-containter{
+    margin: 40px 0px;
+    display: incline-block;
+    height: 50px;
+    width: 30px;
+}
+button{
+    height:50px;
+    width:200px;
+}
+button-div{
+    margin-top: 100px;
+    display:none;
+    /display:none/
+}
+header{
+    position:fixed;
+    width:100%;
+    border-bottom: 2px solid black;
+    top: 0;
+    /* prevents the table from overlapping the the heading */
+    z-index: 9;
+}
+
+footer{
+    position:fixed;
+    width:100%;
+    border-top: 2px solid black;
+    bottom: 0;
+}
+
+.sticky-container{
+    width: 100%;
+    border:2px solid black;
+    position: sticky;
+    top: 0;
+    z-index: 9;
+
+}
+
+.bg-properties{
+    height: 200px;
+    width: 100%;
+    border: 1px solid black;
+    background-image: url(url(../../Downloads/_.jpeg));
+    /* repeat-x se vo x-axis mai rep[eat hogi repeat-y se vo y-axis mai repeat hogi and no repeat mai kahi 
+    repeat nhi hogi */
+    background-repeat: no-repeat;
+    background-position: top;
+    /* background-size: auto; */
+}
+
+@media screen and (max-width: 768px) {
+      video{
+        width:200px;
+      }
+
+    
+}
+@media screen and (min-width:769px) and (max-width:1023px) {
+      video{
+        width:500px;
+      }
+    
+}
+@media screen and (min-width:1024px{
+    
+}
+p{
+    color:var(--primary-color);
+    
+}
+block-container{
+    border: 1px solid black;
+    margin: 20px;
+    margin-bottom: 60px;
+    padding:20px;
+    display: block;
+}
+span{
+    border:1px solid black;
+    margin: 20px;
+    padding:40px;
+    /height and width wouldn't make any difference in it/
+    height: 50px;
+    width:300px;
+    display:inline-block;
+}
+header{
+    background-color: antiquewhite;
+}
+.relative-block{
+    border: 1px solid black;
+    margin: 20px;
+    height: 200px;
+    width:400px;
+    top:40px;
+    left:40px;
+    position:relative;
+}
+.absolute-block{
+    border:1px olid black;
+    width:200px;
+    height:60px;
+    position: relative;
+    top:40px;
+    left:40px;
+    
+}
+.flex-item{
+    background-color: lightblue;
+    color: #000;
+    padding: 30px;
+    border: 1px solid black;
+    width: 30%;
+}
+.flex-container{
+    display:flex;
+    /for direction/
+    flex-direction: row;
+    /allow for next line/
+    flex-wrap: wrap;
+    /provide the gap between box/
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    background-color: #ccc;
+}
+.grid-item{
+    background-color: orange;
+    color: white;
+    padding: 20px;
+    border: 1px solid black;
+}
+.grid container{
+    background-color: green;
+    color: white;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+button{
+    padding:10px 20px;
+    background-color: skyblue;
+    border: 1px solid #000;
+    margin: 20px;
+
+
+}
+button:active{
+    background-color: blueviolet;
+}
+li:first-child{
+    color: blue;
+}
+li:nth-child{
+    color:yellow:
+}
+li:checked{
+    accent-color:red;
+}
+input:checked+label{
+    color: red;
+}
+p::before{
+    content:"*";
+    color: red;
+}
+p::after{
+    content: "*";
+    color: red;
+}
+h1::first-letter{
+    color: blue;
+
+}
+h2::first-line{
+    color:blueviolet;
+}
+h3::selection{
+    color: yellow;
+}
+p{
+    color: var(--primary-color);
+}
+.box-ope{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border: 1px solid #000;
+    /* transform: translate(50px,20px);
+    /(horizontally,vertically/
+    /* transform: rotate(20deg);
+    transform: scale(1.5); */
+    /* transform: skew(20deg); */ 
+    transition: transform 900-ms ease-in 200ms;
+}
+.box-ope:hover{
+    transform: translateX(50px);
+}
+body{
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial;
+}
+p{
+   background-color: aliceblue;
+}
+
+\'Element selector\
+p{
+    color: blue;
+}
+a{
+    color: brown;
+}
+\'id selector\
+      #heading {
+        color: crimson;
+      }
+\'class selector\
+
+.about para {
+    color: chartreuse;
+}
+  \ group selector\
+  h2,p,a {
+        font-size: 24px;
+  }
+ footer p{
+      font-size: 14px;
+      color: red;
+ }
+
+ footer {
+    
+ }
+ 
